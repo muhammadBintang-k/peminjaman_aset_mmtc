@@ -37,7 +37,7 @@ class LendingController extends Controller
                     $pemeliharaan = $request->input('status_pemeliharaan');
                     $peminjamanStatus = 'tersedia';
 
-                    if (in_array($pemeliharaan, ['rusak berat', 'hilang'])) {
+                    if (in_array($pemeliharaan, ['rusak ringan', 'rusak berat', 'hilang'])) {
                         $peminjamanStatus = 'tidak aktif';
                     }
 
